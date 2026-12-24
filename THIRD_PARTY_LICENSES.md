@@ -70,10 +70,7 @@ The software architecture and dependency footprint directly uphold the 10 Govern
 ## 5. Security Reporting & Contact Contacts
 
 For vulnerability reporting, licensing inquiries, or compliance audits:
-- **Security Team**: `security@open-bricks.org`
-- **Alternative**: `security@ellmos.ai`
-- **Maintainer**: `support@lukasgeiger.com`
-- **Lead Maintainer**: `lukas@open-bricks.org`
+- **Security Team**: `kontakt@lukas-geiger-ai.de`
 - **Response SLAs**: Initial response within 48 hours; triage assessment within 5 business days.
 
 ---

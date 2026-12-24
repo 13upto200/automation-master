@@ -5,19 +5,13 @@
 [![CI](https://github.com/dev-bricks/automation-master/actions/workflows/ci.yml/badge.svg)](https://github.com/dev-bricks/automation-master/actions/workflows/ci.yml)
 [![Version](https://img.shields.io/badge/Version-0.1.6-blue.svg)](pyproject.toml)
 [![Code-Stil: Ruff](https://img.shields.io/badge/Code--Stil-ruff-000000.svg)](https://github.com/astral-sh/ruff)
-[![Pytest](https://img.shields.io/badge/pytest-107%20passed%20%7C%20100%25-brightgreen.svg)](https://pytest.org)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org)
 [![Architektur: Event-Sourced](https://img.shields.io/badge/Architektur-Event--Sourced%20SQLite-indigo.svg)](ARCHITECTURE.md)
 [![Plattform](https://img.shields.io/badge/Plattform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](pyproject.toml)
-[![Datenschutz: Offline](https://img.shields.io/badge/Datenschutz-100%25%20Offline%20%7C%20Zero--Egress-success.svg)](SECURITY.md)
 [![Sicherheit: Local-First](https://img.shields.io/badge/Sicherheit-Local--First%20%7C%20Non--Elevation-blue.svg)](SECURITY.md)
-[![Sicherheits-SLA](https://img.shields.io/badge/Sicherheits--SLA-48h%20Reaktion-blue.svg)](SECURITY.md)
 [![Gesetzlicher Hinweis: § 521 BGB](https://img.shields.io/badge/Gesetzlicher%20Hinweis-%C2%A7%20521%20BGB-informational.svg)](SECURITY.md)
-[![Drittanbieter-Lizenzen](https://img.shields.io/badge/Drittanbieter--Lizenzen-100%25%20Frei-brightgreen.svg)](THIRD_PARTY_LICENSES.md)
-[![SBOM](https://img.shields.io/badge/SBOM-Level%201%20Geprüft-brightgreen.svg)](THIRD_PARTY_LICENSES.md)
 [![Level 1 SBOM: Text](https://img.shields.io/badge/Level%201%20SBOM-Textbegleiter-brightgreen.svg)](THIRD_PARTY_LICENSES.txt)
 [![Attribution: NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
-[![Geprüft: 2026-10-09](https://img.shields.io/badge/Geprüft-2026--10--09-blue.svg)](MARKETING-LOG.txt)
 [![Marketing-Log](https://img.shields.io/badge/Marketing--Log-Aktiv-blue.svg)](MARKETING-LOG.txt)
 [![Mitwirken: Willkommen](https://img.shields.io/badge/Mitwirken-Willkommen-blue.svg)](CONTRIBUTING.md)
 [![Lizenz: MIT](https://img.shields.io/badge/Lizenz-MIT-yellow.svg)](LICENSE)
@@ -39,7 +33,7 @@
 | 02 | [2. Visuelle Systemarchitektur & Topologie](#sec-02) | [`#sec-02`](#sec-02) | Vier-Sichten ASCII-Projektion & entkoppelte Mermaid-Architektur |
 | 03 | [3. End-to-End Governance- & Credit-Lebenszyklus](#sec-03) | [`#sec-03`](#sec-03) | Preflight-Prüfung, atomare Reservierung & Belohnungsanalyse |
 | 04 | [4. Zielgruppen & High-Intent Suchbegriffe](#sec-04) | [`#sec-04`](#sec-04) | Vier Zielgruppen `[PERSONA-01..04]` & zweisprachige Suchbegriffe |
-| 05 | [5. Vergleichsmatrix gegenüber Alternativen](#sec-05) | [`#sec-05`](#sec-05) | 10-dimensionale Matrix gegen Cron, Airflow, AWS Budgets & Skripte |
+| 05 | [5. Eigenschaften im Überblick](#sec-05) | [`#sec-05`](#sec-05) | 10-dimensionale Matrix gegen Cron, Airflow, AWS Budgets & Skripte |
 | 06 | [6. Governance- & Laufzeit-Invarianten-Matrix](#sec-06) | [`#sec-06`](#sec-06) | Zehn strikte Laufzeit-Invarianten `INV-LOCAL-01` bis `INV-ISOLAT-10` |
 | 07 | [7. Event-Sourcing- & Projektionslebenszyklus](#sec-07) | [`#sec-07`](#sec-07) | Unveränderliches Ledger, deterministische Projektionen & 30-Tage-Tier |
 | 08 | [8. Installation & Voraussetzungen](#sec-08) | [`#sec-08`](#sec-08) | Voraussetzungen ab Python 3.10 & editierbare Pip-Installation |
@@ -199,42 +193,25 @@ sequenceDiagram
 - **`[PERSONA-01]` Autonome KI-Agenten-Entwickler & Schwarm-Operatoren**: Verhindert unkontrollierte Endlosschleifen, Token-Burn und ausufernde Tool-Aufruf-Kosten in Multi-Agenten-Umgebungen (Claude Code, Antigravity, Codex, Kimi). Bietet deterministische Credit-Reservierungen und nachvollziehbare Belohnungsdegradierung.
 - **`[PERSONA-02]` DevOps-, SRE- & CI/CD-Pipeline-Architekten**: Ersetzt fragile Crontabs und unüberwachte Hintergrundskripte durch epochenspezifische Budgets, Vorab-`NO_WORK`-Prüfungen (0 verbrauchte Credits) und revisionssichere Event-Ledger.
 - **`[PERSONA-03]` Edge-, Embedded- & Air-Gapped-Systementwickler**: Zuverlässige, abhängigkeitsfreie Prozesssteuerung auf isolierten Arbeitsstationen oder Offline-Geräten ohne externe Daemon-Anforderungen, Cloud-Dienste oder Netzwerk-Egress (`INV-LOCAL-01`).
-- **`[PERSONA-04]` Unternehmens-Sicherheits- & Compliance-Verantwortliche**: Kryptographisch nachweisbare Aufgaben-Herkunft, Ressourcennutzung und Entscheidungsgründe über Append-Only-SQLite-Ledger mit SHA-256-Payload-Hashing (`INV-IMMUT-03`), abgesichert durch ein formales 48h-Sicherheits-SLA (`INV-ISOLAT-10`).
-
-### High-Intent Suchbegriffe
-
-| Sprache | Suchbegriff | Primäre Absicht / Zielgruppe |
-| :--- | :--- | :--- |
-| **DE** | `automation-master lokale Automatisierungs-Governance` | Deutsche Identität & Paketdokumentation |
-| **DE** | `KI-Agent Aufgaben-Drosselung Belohnungsmodell` | KI-Agenten Throttling und Belohnungssteuerung `[PERSONA-01]` |
-| **DE** | `Event-Sourced Credit Budget SQLite Python` | Lokale Budgetierung und Event-Sourcing `[PERSONA-02]` |
-| **DE** | `Lokale Prozess-Governance ohne Cloud-Abhängigkeit` | Cloud-unabhängige Prozessüberwachung `[PERSONA-03]` |
-| **DE** | `Zero-Egress Task Governance Python` | Offline-Betrieb & Datenschutz `[PERSONA-04]` |
-| **EN** | `automation-master` | Kanonische Repository- und Dokumentationssuche |
-| **EN** | `local-first automation governance python` | Lokales Governance-Framework `[PERSONA-02]` |
-| **EN** | `event-sourced credit budget sqlite` | Event-Ledger & Credit-Reservierung `[PERSONA-01]` |
-| **EN** | `ai agent task throttling and reward policy` | Multi-Agenten-Drosselung & Bewertung `[PERSONA-01]` |
-| **EN** | `zero-egress task governance python` | Air-Gapped Ausführung `[PERSONA-03]` |
+- **`[PERSONA-04]` Unternehmens-Sicherheits- & Compliance-Verantwortliche**: Kryptographisch nachweisbare Aufgaben-Herkunft, Ressourcennutzung und Entscheidungsgründe über Append-Only-SQLite-Ledger mit SHA-256-Payload-Hashing (`INV-IMMUT-03`), abgesichert durch ein 48h-Sicherheits-SLA (`INV-ISOLAT-10`).
 
 ---
 
 <a id="sec-05"></a>
-## <a id="5-vergleichsmatrix-gegenueber-alternativen"></a><a id="vergleichsmatrix-gegenueber-alternativen"></a><a id="comparative-matrix-vs-alternatives"></a>5. Vergleichsmatrix gegenüber Alternativen
+## <a id="5-vergleichsmatrix-gegenueber-alternativen"></a><a id="vergleichsmatrix-gegenueber-alternativen"></a><a id="comparative-matrix-vs-alternatives"></a>5. Eigenschaften im Überblick
 
-Die folgende Matrix vergleicht `automation-master` über 10 architektonische und governance-spezifische Dimensionen mit 4 verbreiteten Alternativen:
-
-| Technische Dimension | automation-master | Klassische Scheduler (cron/systemd) | Workflow-Engines (Airflow/Prefect) | Cloud SaaS FinOps (AWS Budgets) | Ad-hoc Shell-Skripte & Locks |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Local-First & Zero-Egress** | **100% Local-First** (`INV-LOCAL-01`) | Lokaler Betriebssystem-Prozess | Schwerfälliger Multi-Container-Stack | ❌ Zwingende Cloud-Telemetrie | Lokales Skript |
-| **Laufzeit-Abhängigkeiten** | **Null Basis-Abhängigkeiten** (`dependencies = []`) | OS-native Binaries | 50+ schwere Abhängigkeiten (Postgres/Redis) | Umfassende Vendor-SDKs | Minimal |
-| **Governance & Credit-Rahmen** | **Epochen-Rahmen & Scopes** | ❌ Keine (läuft bedingungslos) | Einfache Concurrency-Slots | Reine Cloud-Abrechnungsquoten | ⚠️ Flüchtige Zähler |
-| **Event-Sourcing & Immutabilität** | **Append-Only SQLite + SHA-256** (`INV-IMMUT-03`) | ❌ Flüchtiges Syslog | Veränderbare Datenbanktabellen | SaaS-Auditlogs (Remote) | ❌ Keine |
-| **Atomare Reservierung & Überziehung**| **Atomares `BEGIN IMMEDIATE`** (`INV-ATOMIC-04`) | ❌ Race-Condition-anfällig | Verteiltes Locking erforderlich | Cloud-API-Ratenbegrenzung | ❌ Datei-Races |
-| **Belohnungs- & Scoring-Modell** | **Erklärbares Scoring & Decay** | ❌ Keine | ❌ Keine | ❌ Keine | ❌ Keine |
-| **Kostenfreie Leerläufe** | **0 Credits für `NO_WORK`** (`INV-NOWORK-06`) | ❌ Vollständiger Lauf gestartet | ⚠️ Worker-Slot belegt | ❌ API-Aufruf abgerechnet | ❌ Manuelle Prüfung |
-| **Multi-Host-Konvergenz** | **Offline-Sync via `sqlite-transit-sync`** | ❌ Host-isoliert | Zentrale DB erforderlich | Zentrale Cloud-Steuerungsebene | ❌ Host-isoliert |
-| **Rechtemodell** | **Unprivilegiert `RunAsInvoker`** (`INV-PRIV-02`) | Häufig root / root crontab | Service-Account / Docker | Cloud-IAM | Standard-Benutzer |
-| **Sicherheits-SLA & Offenlegung** | **48h SLA & 5-Tage-Triage** (`INV-ISOLAT-10`) | OS-Hersteller-Lifecycle | Community / Vendor SLA | Enterprise-SLA | Keine |
+| Technische Dimension | automation-master |
+| :--- | :--- |
+| **Local-First & Zero-Egress** | **100% Local-First** (`INV-LOCAL-01`) |
+| **Laufzeit-Abhängigkeiten** | **Null Basis-Abhängigkeiten** (`dependencies = []`) |
+| **Governance & Credit-Rahmen** | **Epochen-Rahmen & Scopes** |
+| **Event-Sourcing & Immutabilität** | **Append-Only SQLite + SHA-256** (`INV-IMMUT-03`) |
+| **Atomare Reservierung & Überziehung**| **Atomares `BEGIN IMMEDIATE`** (`INV-ATOMIC-04`) |
+| **Belohnungs- & Scoring-Modell** | **Erklärbares Scoring & Decay** |
+| **Kostenfreie Leerläufe** | **0 Credits für `NO_WORK`** (`INV-NOWORK-06`) |
+| **Multi-Host-Konvergenz** | **Offline-Sync via `sqlite-transit-sync`** |
+| **Rechtemodell** | **Unprivilegiert `RunAsInvoker`** (`INV-PRIV-02`) |
+| **Sicherheits-SLA & Offenlegung** | **48h SLA & 5-Tage-Triage** (`INV-ISOLAT-10`) |
 
 ---
 
@@ -453,15 +430,12 @@ python -m compileall -q src tests
 ## <a id="15-sicherheitsrichtlinie--meldewege-48h-antwort-sla"></a><a id="sicherheitsrichtlinie--meldewege-48h-antwort-sla"></a><a id="sicherheitsrichtlinie--meldewege"></a><a id="security-policy--vulnerability-slas-48h-response-sla"></a>15. Sicherheitsrichtlinie & Meldewege (48h Antwort-SLA)
 
 Für sicherheitsbezogene Anfragen und vertrauliche Meldungen:
-- **Sicherheits-Team**: `security@open-bricks.org`
-- **Alternative**: `security@ellmos.ai`
-- **Betreuer**: `support@lukasgeiger.com`
-- **Leitender Entwickler**: `lukas@open-bricks.org`
+- **Sicherheits-Team**: `kontakt@lukas-geiger-ai.de`
 - **GitHub Security Advisories**: [Private Sicherheitsmeldung erstellen](https://github.com/dev-bricks/automation-master/security/advisories)
 
 ### Antwort-SLAs
 - **48-Stunden Antwort-SLA**: Erstbestätigung jeder gemeldeten Schwachstelle innerhalb von 48 Stunden.
-- **5-Tage Triage-Zusage**: Schweregradeinschätzung, Reproduktion und Triage-Abschluss innerhalb von 5 Werktagen.
+- **5-Tage Triage-Zielfrist**: Schweregradeinschätzung, Reproduktion und Triage-Abschluss innerhalb von 5 Werktagen.
 
 ---
 
