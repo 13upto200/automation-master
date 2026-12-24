@@ -1,5 +1,9 @@
 # Security Policy / Sicherheitsrichtlinie
 
+> **Response times:** This is a small open-source project. All response times named in this repository are goals, not commitments.
+>
+> **Antwortzeiten:** Dies ist ein kleines Open-Source-Projekt. Alle in diesem Repository genannten Antwortzeiten sind Ziele, keine Zusagen.
+
 [English](#english) | [Deutsch](#deutsch)
 
 ---
@@ -37,15 +41,12 @@
 ### Reporting Security Vulnerabilities & SLAs
 
 If you discover a potential security issue or vulnerability, please report it privately:
-- **Email**: `security@open-bricks.org`
-- **Alternative**: `security@ellmos.ai`
-- **Maintainer**: `support@lukasgeiger.com`
-- **Lead Maintainer**: `lukas@open-bricks.org`
+- **Email**: `kontakt@lukas-geiger-ai.de`
 - **GitHub Security Advisories**: [Open a private advisory](https://github.com/dev-bricks/automation-master/security/advisories)
 
 #### Security Response SLAs
 - **48-Hour Response SLA**: Initial acknowledgment of all vulnerability reports within 48 hours.
-- **5-Day Triage Commitment**: Severity assessment, reproduction, and triage completed within 5 business days.
+- **5-Day Triage Goal**: Severity assessment, reproduction, and triage completed within 5 business days.
 
 Please include reproduction steps and environment details. Do not open public GitHub issues containing event payloads, private configurations, or local filesystem paths.
 
@@ -78,13 +79,10 @@ Please include reproduction steps and environment details. Do not open public Gi
 ### Meldung von Sicherheitslücken & SLAs
 
 Sicherheitsrelevante Schwachstellen bitte vertraulich per E-Mail melden:
-- **E-Mail**: `security@open-bricks.org`
-- **Alternativ**: `security@ellmos.ai`
-- **Maintainer**: `support@lukasgeiger.com`
-- **Lead Maintainer**: `lukas@open-bricks.org`
+- **E-Mail**: `kontakt@lukas-geiger-ai.de`
 - **GitHub Security Advisories**: [Private Sicherheitsmeldung eröffnen](https://github.com/dev-bricks/automation-master/security/advisories)
 
 #### Sicherheits-Reaktions-SLAs
-- **48-Stunden-Reaktions-SLA**: Bestätigung des Eingangs jeder Sicherheitsmeldung innerhalb von maximal 48 Stunden.
-- **5-Tage-Triage-Zusage**: Fachliche Triage, Risikobewertung und Schwachstellenanalyse innerhalb von 5 Werktagen.
+- **48-Stunden-Reaktions-SLA**: Bestätigung des Eingangs jeder Sicherheitsmeldung möglichst innerhalb von 48 Stunden.
+- **5-Tage-Triage-Zielfrist**: Fachliche Triage, Risikobewertung und Schwachstellenanalyse innerhalb von 5 Werktagen.
 

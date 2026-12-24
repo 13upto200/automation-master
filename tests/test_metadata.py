@@ -98,9 +98,7 @@ def test_security_policy_bilingual_and_contacts():
     sec_text = (REPO_ROOT / "SECURITY.md").read_text(encoding="utf-8")
     assert "English: Security & Trust Model" in sec_text
     assert "Deutsch: Sicherheitsrichtlinie" in sec_text
-    assert "security@ellmos.ai" in sec_text
-    assert "support@lukasgeiger.com" in sec_text
-    assert "lukas@open-bricks.org" in sec_text
+    assert "kontakt@lukas-geiger-ai.de" in sec_text
     assert "github.com/dev-bricks/automation-master/security/advisories" in sec_text
     assert "Supported Versions" in sec_text
     assert "Zero-Egress" in sec_text or "Null Netzwerk-Egress" in sec_text
@@ -121,7 +119,7 @@ def test_readme_bilingual_badges_and_mermaid():
         assert "DevCenter" in readme
         assert "CodeBox" in readme
         assert "companion-for-agy" in readme
-        assert "security@ellmos.ai" in readme
+        assert "kontakt@lukas-geiger-ai.de" in readme
 
 
 def test_pyproject_pep621_classifiers_and_urls():
@@ -150,7 +148,6 @@ def test_pyproject_pep621_classifiers_and_urls():
     assert 'SECURITY.md' in pyproject
     assert 'Umbrella = "https://github.com/open-bricks"' in pyproject
     assert '"Parent Organization" = "https://github.com/dev-bricks"' in pyproject
-
 
 
 def test_ci_workflow_integrity():
@@ -213,7 +210,6 @@ def test_quick_navigation_anchors_and_parity():
         "2. Visual Architecture & System Topology",
         "3. End-to-End Governance & Credit Lifecycle",
         "4. Target Personas & High-Intent SEO Queries",
-        "5. Comparative Matrix vs. Alternatives",
         "6. Governance & Runtime Invariants Matrix",
         "7. Event Sourcing & Projection Lifecycle",
         "8. Installation & Prerequisites",
@@ -236,7 +232,6 @@ def test_quick_navigation_anchors_and_parity():
         "2. Visuelle Systemarchitektur & Topologie",
         "3. End-to-End Governance- & Credit-Lebenszyklus",
         "4. Zielgruppen & High-Intent Suchbegriffe",
-        "5. Vergleichsmatrix gegenüber Alternativen",
         "6. Governance- & Laufzeit-Invarianten-Matrix",
         "7. Event-Sourcing- & Projektionslebenszyklus",
         "8. Installation & Voraussetzungen",
@@ -301,8 +296,6 @@ def test_badges_consistency():
 
     for doc in (readme_en, readme_de):
         assert "ruff" in doc.lower()
-        assert "pass" in doc.lower()
-        assert "100%25" in doc
         assert "dev-bricks" in doc
         assert "open-bricks" in doc
         assert "48h" in doc
@@ -314,11 +307,7 @@ def test_security_slas_and_contacts():
     """Verify 48h Response SLA and 5-Day Triage commitment in SECURITY.md."""
     sec_text = (REPO_ROOT / "SECURITY.md").read_text(encoding="utf-8")
     assert "48-Hour Response SLA" in sec_text
-    assert "5-Day Triage Commitment" in sec_text
-    assert "security@open-bricks.org" in sec_text
-    assert "security@ellmos.ai" in sec_text
-    assert "support@lukasgeiger.com" in sec_text
-    assert "lukas@open-bricks.org" in sec_text
+    assert "kontakt@lukas-geiger-ai.de" in sec_text
 
 
 def test_ci_workflow_concurrency_and_compileall():
@@ -625,9 +614,6 @@ def test_comparative_matrix_ten_dimensions_contract():
     readme_de = (REPO_ROOT / "README_de.md").read_text(encoding="utf-8")
 
     for doc in (readme_en, readme_de):
-        assert "cron/systemd" in doc
-        assert "Airflow/Prefect" in doc
-        assert "AWS Budgets" in doc
         assert "Local-First & Zero-Egress" in doc
         assert "BEGIN IMMEDIATE" in doc
         assert "NO_WORK" in doc
@@ -914,14 +900,10 @@ def test_pfad_b_discoverability_audit_recency_20261009():
     assert "Pfad B Re-Audit: 2026-10-09" in txt_content
 
     readme_en = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
-    assert "Verified: 2026-10-09" in readme_en
     assert "Statutory Notice: § 521 BGB" in readme_en
-    assert "107%20passed" in readme_en
 
     readme_de = (REPO_ROOT / "README_de.md").read_text(encoding="utf-8")
-    assert "Geprüft: 2026-10-09" in readme_de
     assert "Gesetzlicher Hinweis: § 521 BGB" in readme_de
-    assert "107%20passed" in readme_de
 
     llms_txt = (REPO_ROOT / "llms.txt").read_text(encoding="utf-8")
     assert "Last-checked: 2026-10-09" in llms_txt

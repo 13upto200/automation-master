@@ -42,7 +42,7 @@ Part of the dev-bricks ecosystem and open-bricks umbrella. Version 0.1.6, Python
 - [README.md](https://github.com/dev-bricks/automation-master/blob/main/README.md): Primary English documentation, 18-point quick navigation, architecture overview, and usage.
 - [README_de.md](https://github.com/dev-bricks/automation-master/blob/main/README_de.md): German documentation and quickstart.
 - [ARCHITECTURE.md](https://github.com/dev-bricks/automation-master/blob/main/ARCHITECTURE.md): Architectural boundaries, event models, and reservation protocols.
-- [SECURITY.md](https://github.com/dev-bricks/automation-master/blob/main/SECURITY.md): Security policy, local-first storage invariants, and confidential reporting contacts (`security@open-bricks.org`, `security@ellmos.ai`, `support@lukasgeiger.com`, `lukas@open-bricks.org`).
+- [SECURITY.md](https://github.com/dev-bricks/automation-master/blob/main/SECURITY.md): Security policy, local-first storage invariants, and confidential reporting contacts (`kontakt@lukas-geiger-ai.de`).
 - [NOTICE](https://github.com/dev-bricks/automation-master/blob/main/NOTICE): Formal copyright and attribution notices.
 - [CHANGELOG.md](https://github.com/dev-bricks/automation-master/blob/main/CHANGELOG.md): Version history.
 - [CONTRIBUTING.md](https://github.com/dev-bricks/automation-master/blob/main/CONTRIBUTING.md): Contributing guidelines, foundational invariants, and quality gates.
