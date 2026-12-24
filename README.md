@@ -33,7 +33,7 @@
 | 02 | [2. Visual Architecture & System Topology](#sec-02) | [`#sec-02`](#sec-02) | ASCII Four-View Topology projection & Mermaid decoupled flow |
 | 03 | [3. End-to-End Governance & Credit Lifecycle](#sec-03) | [`#sec-03`](#sec-03) | Preflight skip, atomic reservations & reward evaluations |
 | 04 | [4. Target Personas & High-Intent SEO Queries](#sec-04) | [`#sec-04`](#sec-04) | 4 technical personas `[PERSONA-01..04]` & bilingual discoverability |
-| 05 | [5. At a glance](#sec-05) | [`#sec-05`](#sec-05) | |
+| 05 | [5. At a glance](#sec-05) | [`#sec-05`](#sec-05) | Key properties |
 | 06 | [6. Governance & Runtime Invariants Matrix](#sec-06) | [`#sec-06`](#sec-06) | Ten strict invariants `INV-LOCAL-01` through `INV-ISOLAT-10` |
 | 07 | [7. Event Sourcing & Projection Lifecycle](#sec-07) | [`#sec-07`](#sec-07) | Append-only ledger mutations, projections & 30-day retention tier |
 | 08 | [8. Installation & Prerequisites](#sec-08) | [`#sec-08`](#sec-08) | Python 3.10+ prerequisites & editable pip packaging |

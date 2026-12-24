@@ -33,7 +33,7 @@
 | 02 | [2. Visuelle Systemarchitektur & Topologie](#sec-02) | [`#sec-02`](#sec-02) | Vier-Sichten ASCII-Projektion & entkoppelte Mermaid-Architektur |
 | 03 | [3. End-to-End Governance- & Credit-Lebenszyklus](#sec-03) | [`#sec-03`](#sec-03) | Preflight-Prüfung, atomare Reservierung & Belohnungsanalyse |
 | 04 | [4. Zielgruppen & High-Intent Suchbegriffe](#sec-04) | [`#sec-04`](#sec-04) | Vier Zielgruppen `[PERSONA-01..04]` & zweisprachige Suchbegriffe |
-| 05 | [5. Eigenschaften im Überblick](#sec-05) | [`#sec-05`](#sec-05) | 10-dimensionale Matrix gegen Cron, Airflow, AWS Budgets & Skripte |
+| 05 | [5. Eigenschaften im Überblick](#sec-05) | [`#sec-05`](#sec-05) | Wichtigste Merkmale |
 | 06 | [6. Governance- & Laufzeit-Invarianten-Matrix](#sec-06) | [`#sec-06`](#sec-06) | Zehn strikte Laufzeit-Invarianten `INV-LOCAL-01` bis `INV-ISOLAT-10` |
 | 07 | [7. Event-Sourcing- & Projektionslebenszyklus](#sec-07) | [`#sec-07`](#sec-07) | Unveränderliches Ledger, deterministische Projektionen & 30-Tage-Tier |
 | 08 | [8. Installation & Voraussetzungen](#sec-08) | [`#sec-08`](#sec-08) | Voraussetzungen ab Python 3.10 & editierbare Pip-Installation |
